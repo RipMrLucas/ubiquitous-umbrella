@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Private Free Model Hub</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <div class="header-top">
+          <div>
+            <p class="eyebrow">Owner-only access</p>
+            <h1>Private Free Model Hub</h1>
+          </div>
+          <button class="toggle" id="themeToggle" type="button" aria-pressed="false">
+            Dark mode
+          </button>
+        </div>
+        <p class="subtitle">
+          A simple, private space that routes your prompts through your OpenAI key.
+        </p>
+      </header>
+
+      <section class="card">
+        <h2>Send a prompt</h2>
+        <label>
+          Owner access token
+          <input id="token" type="password" placeholder="Your ADMIN_TOKEN" autocomplete="current-password" />
+        </label>
+        <label>
+          Message
+          <textarea id="message" rows="5" placeholder="Ask anything..."></textarea>
+        </label>
+        <button id="send">Send</button>
+        <div id="status" role="status" aria-live="polite"></div>
+      </section>
+
+      <section class="card">
+        <h2>Reply</h2>
+        <pre id="reply">Your response will appear here.</pre>
+      </section>
+
+      <section class="card muted">
+        <h2>Free models (coming soon)</h2>
+        <p>
+          Once everything is working, this area will list the additional free models you want to
+          surface. We can add them after the core flow is verified.
+        </p>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
